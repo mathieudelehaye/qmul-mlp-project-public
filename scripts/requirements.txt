@@ -1,0 +1,14 @@
+parquet-cli
+parquet-tools
+notebook
+jupyterlab
+pandas
+pyarrow
+tqdm
+ipykernel 
+pip
+scikit-learn
+matplotlib
+seaborn
+dotenv
+scipy
